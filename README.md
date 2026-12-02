@@ -41,20 +41,27 @@ These capabilities help developers create flexible popup experiences that improv
 
 **Visual Studio Code**
 
-1. Open the repository folder.
-2. Navigate to the server project directory.
+1. Open the repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Navigate to the `Server` project directory:
 
 ```bash
-cd Server
+cd Server 
+```
+
+4. Restore project dependencies:
+
+```bash
 dotnet restore
+```
+
+5. Run the application:
+
+```bash
 dotnet run
 ```
 
-3. Open the local application URL displayed in the terminal output.
-
-## Project Structure
-
-`Pages/Index.razor` - Main sample page that demonstrates draggable, resizable, and animated Syncfusion Dialog components, including newsletter subscription and success confirmation dialogs.
+6. Open the local URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
